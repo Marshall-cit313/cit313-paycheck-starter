@@ -1,0 +1,20 @@
+{
+  "name": "CIT 313 Paycheck Calculator",
+  "image": "mcr.microsoft.com/devcontainers/php:8.5",
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Paycheck Calculator",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bmewburn.vscode-intelephense-client"
+      ]
+    }
+  }
+}
